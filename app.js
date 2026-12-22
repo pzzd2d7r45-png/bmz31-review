@@ -18,11 +18,11 @@ all('.controls button').forEach((b,i)=>b.onclick=()=>{
 })
 all('.filters button').forEach((b,i)=>b.onclick=()=>{
  all('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b))
- items.forEach((a,j)=>a.hidden=i===1?j>=4:i===2?j<4:false)
+ items.forEach((a,j)=>a.hidden=i!==0 && [1,1,1,1,2,2,2,3,4,5][j]!==i)
 })
 q('#menu').onclick=()=>q('#menu').setAttribute('aria-expanded',q('nav').classList.toggle('open'))
 q('nav').onclick=()=>{if(q('nav.open'))q('#menu').click()}
-all('a[href$=".jpg"],a[href$=".webp"]').forEach(a=>a.onclick=e=>{
+all('a[href$=".jpg"],a[href$=".webp"],a.focuspic,a.parts-photo').forEach(a=>a.onclick=e=>{
  e.preventDefault()
  q('dialog img').src=a.href
  q('dialog img').alt=a.textContent||a.querySelector('img').alt
@@ -80,3 +80,6 @@ up.onclick=()=>{
  scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
 }
 placeUp()
+
+const volume=()=>{const [a,r]=all('#calc input'),v=a.valueAsNumber*r.valueAsNumber;q('#calc output').textContent=a.validity.valid&&r.validity.valid&&Number.isFinite(v)?v.toLocaleString('ru-RU',{maximumFractionDigits:2})+' л':'Укажите площадь и норму 200–1000 л/га'}
+all('#calc input').forEach(el=>el.oninput=volume)

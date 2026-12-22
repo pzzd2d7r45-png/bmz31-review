@@ -1,0 +1,13 @@
+.logo img{filter:none;width:clamp(170px,17vw,310px);height:auto}.logo{background:white;padding:10px;border-radius:8px}.sales{display:grid;gap:4px;text-align:right;font-size:15px}.sales a:last-child{color:var(--lime)}header{gap:12px}
+.filters{gap:8px}.filters button{font-size:15px;padding:0 16px}
+.grid a:nth-child(n) img,#parts .parts-cards .parts-photo img{mix-blend-mode:normal}
+.grid a:nth-child(n+5){grid-column:span 4}.grid a:nth-child(n+5) img{height:20vw}
+.grid a:not(:first-child):not([href="#ksg4"]) img{filter:url(#studio)}
+.tools,.tools a,#calc>div{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.tools{margin:28px 0}.tools a{background:#102f23;color:#fff;padding:15px 20px;font-weight:bold;border-radius:40px}.tools a:last-child{background:#d1ff57;color:#102f23}
+#calc{padding:5vw;background:#e5efcc}#calc p{max-width:740px}#calc label{font-weight:bold}#calc input{display:block;width:100%;margin-top:8px;border:1px solid #557660;border-radius:10px;font:22px Arial;padding:12px;color:#102f23}#calc output{font:700 clamp(24px,3vw,48px) Oswald;overflow-wrap:anywhere;max-width:100%}#lease .lease-note{width:min(270px,100%);margin-left:auto}
+#compare .cmp-inner .cmp-grid{grid-template-columns:repeat(4,minmax(0,1fr))}#compare .cmp-row{flex-wrap:wrap}
+@media(max-width:1170px){nav{display:none}nav.open{display:grid;position:absolute;top:100%;background:#102f23;width:100%;padding:22px;border-radius:15px;z-index:5;gap:18px}#menu{display:block}header{justify-content:space-between}.sales{margin-left:auto}#compare .cmp-inner .cmp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){#compare .cmp-inner .cmp-grid{grid-template-columns:1fr}.grid a:nth-child(n+5){grid-column:span 6}.grid a:nth-child(n+5) img{height:28vw}#lease .lease-note{margin:0}}
+@media(max-width:700px){header{height:103px;flex-wrap:wrap;gap:0;align-content:center;row-gap:8px}.sales{display:flex;order:3;justify-content:space-between;width:100%;font-size:clamp(11px,3.35vw,15px)}.hero{padding-top:130px}.grid a:nth-child(n+5){grid-column:span 1}.grid a:nth-child(n+5) img{height:59vw}.filters button{font-size:13px;padding:0 10px}.tools a{font-size:14px}.copy p{display:block;font-size:14px;width:100%;margin-bottom:15px}.stage{height:62vw}.tools{gap:8px}#calc{padding:44px 5vw}#calc label{width:100%}.logo img{width:165px}.copy small{font-size:8px}}
+
+#parts .parts-photo img[src$=".jpg"]{filter:url(#studio);clip-path:inset(0 1%)}
