@@ -14,3 +14,5 @@
 #catalog .tools a{background:#102f23;color:#fff}
 
 #catalog .grid a:nth-child(n) img{filter:url(#studio);padding:1.55vw;mix-blend-mode:normal}
+
+#parts .parts-cards a.parts-photo img[src^="component"]{filter:url(#studio);mix-blend-mode:normal;object-fit:contain}
