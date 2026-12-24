@@ -2,7 +2,7 @@ const q=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],it
 let n=0
 all('.controls button').forEach((b,i)=>b.onclick=()=>{
  n=(n+(i?1:2))%3
- const a=items[n]
+ const a=items[[0,2,3][n]]
  const pic=q('#machine')
  pic.src=['m4.webp','slide-k.svg','slide-uragan.svg'][n]
  all('.spec b').forEach((el,k)=>el.textContent=(n===1?['16 м','4–5 м']:['20 м','5–6 м'])[k])
@@ -18,7 +18,7 @@ all('.controls button').forEach((b,i)=>b.onclick=()=>{
 })
 all('.filters button').forEach((b,i)=>b.onclick=()=>{
  all('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b))
- items.forEach((a,j)=>a.hidden=i!==0 && [1,1,1,1,2,2,2,3,4,5][j]!==i)
+ items.forEach((a,j)=>a.hidden=i!==0 && [1,1,1,1,1,2,2,2,3,4,4,4,5][j]!==i)
 })
 q('#menu').onclick=()=>q('#menu').setAttribute('aria-expanded',q('nav').classList.toggle('open'))
 q('nav').onclick=()=>{if(q('nav.open'))q('#menu').click()}
@@ -81,5 +81,3 @@ up.onclick=()=>{
 }
 placeUp()
 
-const volume=()=>{const [a,r]=all('#calc input'),v=a.valueAsNumber*r.valueAsNumber;q('#calc output').textContent=a.validity.valid&&r.validity.valid&&Number.isFinite(v)?v.toLocaleString('ru-RU',{maximumFractionDigits:2})+' л':'Укажите площадь и норму 200–1000 л/га'}
-all('#calc input').forEach(el=>el.oninput=volume)

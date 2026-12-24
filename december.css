@@ -1,0 +1,14 @@
+#catalog .grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+#catalog .grid a:nth-child(n){grid-column:span 2}
+#catalog .grid a:nth-child(4),#catalog .grid a:nth-child(5){grid-column:span 3}
+#catalog .grid a:nth-child(n) img{height:20vw;padding:1.4vw;object-fit:contain}
+#catalog .grid a:nth-child(n) strong{font-size:clamp(20px,1.8vw,36px)}
+#parts .pumps{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+#parts .pumps .parts-photo{padding:4px}
+#parts .pumps img{filter:url(#studio)}
+.gallery .caption{font-size:14px;color:#46564b}
+#compare img.fan{object-fit:contain}
+@media(max-width:900px){#catalog .grid a:nth-child(n){grid-column:span 3}#catalog .grid a:nth-child(n) img{height:30vw}}
+@media(max-width:700px){#catalog .grid a:nth-child(n){grid-column:span 6}#catalog .grid a:nth-child(n) img{height:54vw;padding:4vw}}
+#compare.compare-v5 .cmp-inner .cmp-photo{background:white;border-radius:16px;padding:12px}
+#catalog .tools a{background:#102f23;color:#fff}
