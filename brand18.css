@@ -1,0 +1,78 @@
+/* Brand 18: append after the existing stylesheets. */
+header .logo {
+  flex: 0 0 auto;
+  gap: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  line-height: 0;
+}
+
+header .logo img {
+  display: block;
+  width: clamp(190px, 17vw, 310px);
+  height: auto;
+  max-width: 100%;
+  filter: url(#brand18-white);
+}
+
+#factory > div > h2 {
+  margin: 0 0 28px;
+}
+
+#factory > div > p:first-of-type {
+  margin-top: 0;
+}
+
+/* Two-column layout remains balanced after the optional .lease-note is removed. */
+#lease {
+  display: grid;
+  grid-template-columns: minmax(64px, 100px) minmax(0, 1fr);
+  align-items: center;
+  gap: 18px 28px;
+}
+
+#lease > img:first-child {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+  max-width: 100px;
+  height: auto;
+}
+
+#lease > div {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+}
+
+#lease > div > h2 {
+  margin: 0 0 14px;
+}
+
+#lease > div > p {
+  margin: 0 0 14px;
+}
+
+@media (max-width: 700px) {
+  header .logo img {
+    width: 165px;
+  }
+
+  #factory > div > h2 {
+    margin-bottom: 24px;
+  }
+
+  #lease {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 14px 18px;
+  }
+
+  #lease > img:first-child {
+    max-width: 64px;
+  }
+}
+
+#uragan .focuspic,#uragan .thumbs img{background:white}
+#lease a{display:inline-flex;align-items:center;gap:6px;max-width:100%;font-size:clamp(14px,1.3vw,18px)}#lease a .go{flex:none;margin:0}
