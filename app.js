@@ -18,7 +18,7 @@ all('.controls button').forEach((b,i)=>b.onclick=()=>{
 })
 all('.filters button').forEach((b,i)=>b.onclick=()=>{
  all('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b))
- items.forEach((a,j)=>a.hidden=i!==0 && [1,1,1,1,1,2,2,2,4,4,4,3,5][j]!==i)
+ items.forEach((a,j)=>a.hidden=i!==0 && [1,1,1,1,1,2,2,2,2,4,4,4,3,5][j]!==i)
 })
 q('#menu').onclick=()=>q('#menu').setAttribute('aria-expanded',q('nav').classList.toggle('open'))
 q('nav').onclick=()=>{if(q('nav.open'))q('#menu').click()}

@@ -3,8 +3,8 @@
 .stage #machine{background:#fff;border-radius:26px;padding:3%;filter:none}
 #factory p{font-size:clamp(16px,1.15vw,20px);line-height:1.55;margin:0 0 1em}
 @media(min-width:901px){
-#catalog .grid>a:nth-child(n+9):nth-child(-n+11){grid-column:span 2}
-#catalog .grid>a:nth-child(n+12){grid-column:span 3}
+#catalog .grid>a:nth-child(n+10):nth-child(-n+13){grid-column:span 2}
+#catalog .grid>a:nth-child(n+13){grid-column:span 3}
 #factory{grid-template-columns: minmax(0, .8fr) minmax(0,1.3fr);align-items:start}
 #factory img{position:sticky;top:125px}
 }
@@ -27,3 +27,7 @@ body #compare.compare-v5 .cmp-grid article{display:flex;flex-direction:column}
 body #compare.compare-v5 .cmp-grid .cmp-dim{margin-top:auto;padding-top:20px}
 .stage #machine{background:transparent;border-radius:0;padding:0;filter:drop-shadow(3px 12px 7px #100f0644)}
 #catalog .grid a:nth-child(n) img,#parts .parts-cards a.parts-photo,#parts .parts-cards .pumps,#parts .parts-cards a.parts-photo img[src]{background:white;filter:none;mix-blend-mode:normal}
+
+@media(min-width:901px){#catalog .grid>a:nth-child(n+6):nth-child(-n+9){grid-column:span 3}}
+#catalog .grid a[href="#upgrade"] strong,#upgrade-title{overflow-wrap:anywhere;hyphens:auto}
+#upgrade-title{font-size:clamp(22px,3vw,36px)}
