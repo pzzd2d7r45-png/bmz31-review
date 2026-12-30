@@ -25,3 +25,5 @@ body #compare#compare.compare-v5 .cmp-inner .cmp-photo{height:170px}
 }
 body #compare.compare-v5 .cmp-grid article{display:flex;flex-direction:column}
 body #compare.compare-v5 .cmp-grid .cmp-dim{margin-top:auto;padding-top:20px}
+.stage #machine{background:transparent;border-radius:0;padding:0;filter:drop-shadow(3px 12px 7px #100f0644)}
+#catalog .grid a:nth-child(n) img,#parts .parts-cards a.parts-photo,#parts .parts-cards .pumps,#parts .parts-cards a.parts-photo img[src]{background:white;filter:none;mix-blend-mode:normal}

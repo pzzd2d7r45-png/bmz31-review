@@ -4,7 +4,7 @@ all('.controls button').forEach((b,i)=>b.onclick=()=>{
  n=(n+(i?1:2))%3
  const a=items[[0,2,3][n]]
  const pic=q('#machine')
- pic.src=['d28-vihr-1.webp','d28-ko-1.webp','d28-uragan-1.webp'][n]
+ pic.src=['cut-vihr.png','cut-ko.png','cut-uragan.png'][n]
  all('.spec b').forEach((el,k)=>el.textContent=(n===1?['16 м','4–5 м']:['20 м','5–6 м'])[k])
  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
  pic.getAnimations().forEach(x=>x.cancel())
