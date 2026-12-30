@@ -1,0 +1,27 @@
+#catalog .grid a:nth-child(n) img[src^="d28-"],#parts .parts-cards .parts-photo img[src$=".jpg"]{background:white;filter:none;clip-path:none;object-fit:contain;mix-blend-mode:normal}
+#parts .parts-cards .parts-photo:has(img[src$=".jpg"]){background:white}
+.stage #machine{background:#fff;border-radius:26px;padding:3%;filter:none}
+#factory p{font-size:clamp(16px,1.15vw,20px);line-height:1.55;margin:0 0 1em}
+@media(min-width:901px){
+#catalog .grid>a:nth-child(n+9):nth-child(-n+11){grid-column:span 2}
+#catalog .grid>a:nth-child(n+12){grid-column:span 3}
+#factory{grid-template-columns: minmax(0, .8fr) minmax(0,1.3fr);align-items:start}
+#factory img{position:sticky;top:125px}
+}
+body #compare#compare.compare-v5 .cmp-inner .cmp-grid{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+body #compare#compare.compare-v5 .cmp-inner .cmp-grid article:nth-child(n){grid-column:auto!important;width:100%;padding:20px clamp(8px,1vw,18px);border:0;border-right:1px solid #ffffff3b;min-width:0}
+body #compare#compare.compare-v5 .cmp-inner .cmp-grid article:last-child{border:0}
+body #compare#compare.compare-v5 .cmp-inner .cmp-photo{height:clamp(126px,12vw,190px);padding:6px}
+body #compare#compare.compare-v5 .cmp-inner h3{font-size:clamp(18px,1.5vw,25px);min-height:2.3em}
+body #compare#compare.compare-v5 .cmp-inner .cmp-row{display:grid!important;grid-template-columns:1fr;gap:4px}
+body #compare#compare.compare-v5 .cmp-inner .cmp-label,body #compare#compare.compare-v5 .cmp-inner .cmp-dim{font-size:clamp(15px,1.16vw,19px)}
+body #compare#compare.compare-v5 .cmp-inner .cmp-value{text-align:left;font-size:clamp(19px,1.55vw,25px)}
+body #compare#compare.compare-v5 .cmp-inner .cmp-link{font-size:16px}
+@media(max-width:980px){
+body #compare#compare.compare-v5 .cmp-inner .cmp-grid{grid-template-columns:repeat(5,clamp(232px,72vw,296px))!important;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;padding-bottom:18px}
+body #compare#compare.compare-v5 .cmp-inner .cmp-grid article:nth-child(n){scroll-snap-align:start;padding:16px}
+body #compare#compare.compare-v5 .cmp-inner .cmp-photo{height:170px}
+#compare .cmp-intro:after{content:" Листайте вправо, чтобы увидеть все пять моделей."}
+}
+body #compare.compare-v5 .cmp-grid article{display:flex;flex-direction:column}
+body #compare.compare-v5 .cmp-grid .cmp-dim{margin-top:auto;padding-top:20px}
