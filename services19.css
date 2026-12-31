@@ -1,0 +1,16 @@
+#services{--svc-green:#102f23;--svc-lime:#d1ff57;box-sizing:border-box;padding:clamp(58px,7vw,112px) 5vw;background:#102f23;color:#f7f7ef;font-family:Arial,sans-serif}
+#services *{box-sizing:border-box}
+#services .services-wrap{max-width:1600px;margin:auto}
+#services .services-head{display:grid;grid-template-columns:1fr minmax(250px,.8fr);column-gap:5vw;align-items:end;margin-bottom:clamp(30px,5vw,68px)}
+#services .services-kicker{grid-column:1/-1;color:var(--svc-lime);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+#services h2{margin:0;color:#fff;font:700 clamp(46px,7.2vw,108px)/.95 Oswald,Arial,sans-serif;letter-spacing:-.045em;text-transform:uppercase}
+#services .services-lead{margin:0;color:#e0e8df;font-size:clamp(15px,1.25vw,18px);line-height:1.75}
+#services .services-list{border-top:1px solid #ffffff50}
+#services .services-list article{display:grid;grid-template-columns:54px minmax(190px,.75fr) 1.15fr;align-items:start;gap:22px;padding:24px 0;border-bottom:1px solid #ffffff50}
+#services .services-number{padding-top:4px;color:var(--svc-lime);font-size:12px;font-weight:700;letter-spacing:.1em}
+#services h3{margin:0;color:#fff;font:700 clamp(20px,2vw,29px)/1.15 Oswald,Arial,sans-serif;text-transform:uppercase}
+#services .services-list p{margin:0;color:#d9e3d8;font-size:15px;line-height:1.65}
+#services .services-phone{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:30px;padding:21px 25px;border-radius:12px;background:var(--svc-lime);color:#102f23;text-decoration:none;font-weight:700}
+#services .services-phone span{font-size:clamp(19px,2.4vw,30px)}
+#services a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(max-width:760px){#services{padding:55px 5vw}#services .services-head{display:block;margin-bottom:30px}#services .services-kicker{display:block;margin-bottom:10px}#services .services-lead{margin-top:16px}#services .services-list article{grid-template-columns:34px 1fr;gap:8px 13px;padding:19px 0}#services h3{font-size:22px}#services .services-list p{grid-column:2;font-size:14px}#services .services-phone{align-items:flex-start;flex-direction:column;gap:8px;padding:18px}}

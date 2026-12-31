@@ -1,0 +1,2 @@
+img[src$="mower19-3.jpg"]{filter:saturate(1.08) hue-rotate(2deg) contrast(1.04) !important}
+img[src$="mower19-4.jpg"],img[src$="mower19-5.jpg"]{filter:saturate(1.49) hue-rotate(13deg) brightness(1.08) contrast(1.05) !important}
